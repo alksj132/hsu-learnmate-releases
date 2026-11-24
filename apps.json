@@ -109,6 +109,13 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.0.28",
+          "date": "2026-11-24T05:57:37.929Z",
+          "localizedDescription": "운동 중 기구 카드 꾹 눌러 끌어 순서 바꾸기, 루틴 설정에 달력(날짜별 한 분할), 두 줄 브랜드 로고 한 줄로",
+          "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.28/MyArc-1.0.28.ipa",
+          "size": 15616158
+        },
+        {
           "version": "1.0.25",
           "date": "2026-11-17T09:36:27.491Z",
           "localizedDescription": "운동 탭 루틴 실행/설정 분리, 시작·이어하기·마치기·더 하기, 분할·기구 건너뛰기, 시작 전 오늘 기구 편집, 운동 중 순서 바꾸기, 기타 먼저, 짐80 로고",
@@ -170,20 +177,13 @@
           "localizedDescription": "적응형 TDEE 다이어트 코치·AI 식단 제안, 헬스장 모드(큰 숫자), 세트 체크 시 휴식 타이머, 보조 글씨 밝게",
           "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.14/MyArc-1.0.14.ipa",
           "size": 15397122
-        },
-        {
-          "version": "1.0.13",
-          "date": "2026-11-17T04:58:34.939Z",
-          "localizedDescription": "운동 탭에서 바로 기구 추가·빼기, 검색, 새 기구 등록",
-          "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.13/MyArc-1.0.13.ipa",
-          "size": 15384682
         }
       ],
-      "version": "1.0.25",
-      "versionDate": "2026-11-17T09:36:27.491Z",
-      "versionDescription": "운동 탭 루틴 실행/설정 분리, 시작·이어하기·마치기·더 하기, 분할·기구 건너뛰기, 시작 전 오늘 기구 편집, 운동 중 순서 바꾸기, 기타 먼저, 짐80 로고",
-      "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.25/MyArc-1.0.25.ipa",
-      "size": 15582365
+      "version": "1.0.28",
+      "versionDate": "2026-11-24T05:57:37.929Z",
+      "versionDescription": "운동 중 기구 카드 꾹 눌러 끌어 순서 바꾸기, 루틴 설정에 달력(날짜별 한 분할), 두 줄 브랜드 로고 한 줄로",
+      "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.28/MyArc-1.0.28.ipa",
+      "size": 15616158
     }
   ],
   "news": []
