@@ -109,6 +109,13 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.0.29",
+          "date": "2026-12-12T11:16:42.972Z",
+          "localizedDescription": "루틴 초기화(몇 분할인지 고르고 처음부터), 건강 앱 하루 소모 칼로리 표시, 마친 웨이트 운동을 건강 앱에 근력 운동으로 기록",
+          "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.29/MyArc-1.0.29.ipa",
+          "size": 15621930
+        },
+        {
           "version": "1.0.28",
           "date": "2026-11-24T05:57:37.929Z",
           "localizedDescription": "운동 중 기구 카드 꾹 눌러 끌어 순서 바꾸기, 루틴 설정에 달력(날짜별 한 분할), 두 줄 브랜드 로고 한 줄로",
@@ -170,20 +177,13 @@
           "localizedDescription": "기구 목록에 회사 배지, 부위 안에서 회사별 정렬",
           "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.15/MyArc-1.0.15.ipa",
           "size": 15399175
-        },
-        {
-          "version": "1.0.14",
-          "date": "2026-11-17T06:05:51.652Z",
-          "localizedDescription": "적응형 TDEE 다이어트 코치·AI 식단 제안, 헬스장 모드(큰 숫자), 세트 체크 시 휴식 타이머, 보조 글씨 밝게",
-          "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.14/MyArc-1.0.14.ipa",
-          "size": 15397122
         }
       ],
-      "version": "1.0.28",
-      "versionDate": "2026-11-24T05:57:37.929Z",
-      "versionDescription": "운동 중 기구 카드 꾹 눌러 끌어 순서 바꾸기, 루틴 설정에 달력(날짜별 한 분할), 두 줄 브랜드 로고 한 줄로",
-      "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.28/MyArc-1.0.28.ipa",
-      "size": 15616158
+      "version": "1.0.29",
+      "versionDate": "2026-12-12T11:16:42.972Z",
+      "versionDescription": "루틴 초기화(몇 분할인지 고르고 처음부터), 건강 앱 하루 소모 칼로리 표시, 마친 웨이트 운동을 건강 앱에 근력 운동으로 기록",
+      "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.29/MyArc-1.0.29.ipa",
+      "size": 15621930
     }
   ],
   "news": []
