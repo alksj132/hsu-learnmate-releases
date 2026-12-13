@@ -109,6 +109,13 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.0.32",
+          "date": "2026-12-13T14:52:36.097Z",
+          "localizedDescription": "운동 중 심박수 실시간 측정(에어팟 프로 3·애플워치, iOS 26, 설정에서 켜기), 휴식 타이머를 다이나믹 아일랜드·잠금 화면에 표시, 저장 오류 수정",
+          "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.32/MyArc-1.0.32.ipa",
+          "size": 17342950
+        },
+        {
           "version": "1.0.30",
           "date": "2026-12-12T11:41:32.963Z",
           "localizedDescription": "새 앱 아이콘 (차가운 새벽)",
@@ -170,20 +177,13 @@
           "localizedDescription": "운동 화면 뒤로가기(세트 없으면 시작 취소), 8스테이션·케이블·스미스 등 운동별 따로 기록",
           "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.19/MyArc-1.0.19.ipa",
           "size": 15550033
-        },
-        {
-          "version": "1.0.18",
-          "date": "2026-11-17T06:33:54.377Z",
-          "localizedDescription": "기구 회사 로고: 싸이벡스 공식 워드마크, 파나타 전체 로고, 로고 칸 넓힘",
-          "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.18/MyArc-1.0.18.ipa",
-          "size": 15543196
         }
       ],
-      "version": "1.0.30",
-      "versionDate": "2026-12-12T11:41:32.963Z",
-      "versionDescription": "새 앱 아이콘 (차가운 새벽)",
-      "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.30/MyArc-1.0.30.ipa",
-      "size": 17134009
+      "version": "1.0.32",
+      "versionDate": "2026-12-13T14:52:36.097Z",
+      "versionDescription": "운동 중 심박수 실시간 측정(에어팟 프로 3·애플워치, iOS 26, 설정에서 켜기), 휴식 타이머를 다이나믹 아일랜드·잠금 화면에 표시, 저장 오류 수정",
+      "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.32/MyArc-1.0.32.ipa",
+      "size": 17342950
     }
   ],
   "news": []
