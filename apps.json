@@ -109,6 +109,13 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.0.34",
+          "date": "2026-12-13T15:30:15.966Z",
+          "localizedDescription": "AI가 Gemini 4 등 가장 최신 모델을 우선 사용",
+          "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.34/MyArc-1.0.34.ipa",
+          "size": 17343239
+        },
+        {
           "version": "1.0.33",
           "date": "2026-12-13T15:05:47.511Z",
           "localizedDescription": "AI 모델 자동 선택 개선(새 모델 동시 점검, 6시간마다 더 좋은 모델로 자동 전환, 멈춘 모델 건너뜀), 누를 때 촉각 반응·눌림 모션, 배경 새 디자인, 오늘 탭 로고 정리",
@@ -170,20 +177,13 @@
           "localizedDescription": "휴식 타이머 켜기·끄기와 시간 직접 입력, 운동 중 새 기구 등록 버튼, 브랜드 자동완성·직접 적어도 같은 브랜드로 묶기",
           "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.21/MyArc-1.0.21.ipa",
           "size": 15559376
-        },
-        {
-          "version": "1.0.20",
-          "date": "2026-11-17T07:40:01.877Z",
-          "localizedDescription": "세트 실패 표시(한 번 더 누르기), 운동 중 기구 추가에 검색·새 기구 등록, 꾹 눌러 루틴 순서 바꾸기",
-          "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.20/MyArc-1.0.20.ipa",
-          "size": 15555505
         }
       ],
-      "version": "1.0.33",
-      "versionDate": "2026-12-13T15:05:47.511Z",
-      "versionDescription": "AI 모델 자동 선택 개선(새 모델 동시 점검, 6시간마다 더 좋은 모델로 자동 전환, 멈춘 모델 건너뜀), 누를 때 촉각 반응·눌림 모션, 배경 새 디자인, 오늘 탭 로고 정리",
-      "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.33/MyArc-1.0.33.ipa",
-      "size": 17342956
+      "version": "1.0.34",
+      "versionDate": "2026-12-13T15:30:15.966Z",
+      "versionDescription": "AI가 Gemini 4 등 가장 최신 모델을 우선 사용",
+      "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.34/MyArc-1.0.34.ipa",
+      "size": 17343239
     }
   ],
   "news": []
