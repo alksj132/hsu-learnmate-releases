@@ -109,6 +109,13 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.0.35",
+          "date": "2026-12-15T07:21:31.493Z",
+          "localizedDescription": "유산소 탭과 앱 안에서 직접 재기, 프리웨이트 운동 추가(인클라인 등 부위별), 루틴 설정에서 새 기구 등록·운동 추가, 운동별 상세 내용 메모, 설정은 오늘 탭 톱니로 이동, 배경 번개 움직임",
+          "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.35/MyArc-1.0.35.ipa",
+          "size": 17358608
+        },
+        {
           "version": "1.0.34",
           "date": "2026-12-13T15:30:15.966Z",
           "localizedDescription": "AI가 Gemini 4 등 가장 최신 모델을 우선 사용",
@@ -170,20 +177,13 @@
           "localizedDescription": "다음 세트 자동 계산(더블 프로그레션, 범위 6~15), 어시스트 기구는 반대 방향, AI 세트 추천 제거, 휴식 타이머 줄 정리",
           "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.22/MyArc-1.0.22.ipa",
           "size": 15559032
-        },
-        {
-          "version": "1.0.21",
-          "date": "2026-11-17T07:49:17.566Z",
-          "localizedDescription": "휴식 타이머 켜기·끄기와 시간 직접 입력, 운동 중 새 기구 등록 버튼, 브랜드 자동완성·직접 적어도 같은 브랜드로 묶기",
-          "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.21/MyArc-1.0.21.ipa",
-          "size": 15559376
         }
       ],
-      "version": "1.0.34",
-      "versionDate": "2026-12-13T15:30:15.966Z",
-      "versionDescription": "AI가 Gemini 4 등 가장 최신 모델을 우선 사용",
-      "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.34/MyArc-1.0.34.ipa",
-      "size": 17343239
+      "version": "1.0.35",
+      "versionDate": "2026-12-15T07:21:31.493Z",
+      "versionDescription": "유산소 탭과 앱 안에서 직접 재기, 프리웨이트 운동 추가(인클라인 등 부위별), 루틴 설정에서 새 기구 등록·운동 추가, 운동별 상세 내용 메모, 설정은 오늘 탭 톱니로 이동, 배경 번개 움직임",
+      "downloadURL": "https://github.com/alksj132/hsu-learnmate-releases/releases/download/myarc-v1.0.35/MyArc-1.0.35.ipa",
+      "size": 17358608
     }
   ],
   "news": []
